@@ -1,0 +1,8 @@
+.transcriptfetch-error {
+	color: var(--text-error);
+	min-height: 1.2em;
+}
+
+.transcriptfetch-input {
+	width: 100%;
+}

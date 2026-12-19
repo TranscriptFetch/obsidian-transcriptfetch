@@ -1,0 +1,10 @@
+{
+	"id": "transcriptfetch",
+	"name": "TranscriptFetch",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.7",
+	"description": "Insert transcripts of YouTube, TikTok and Instagram videos into your notes, with timestamps.",
+	"author": "TranscriptFetch",
+	"authorUrl": "https://transcriptfetch.com",
+	"isDesktopOnly": false
+}
